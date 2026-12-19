@@ -14,3 +14,4 @@ SHA-256 prefix) in the Hugging Face dataset (ADR-005). New rows are appended by
 | 20261128_8c5c477b | 2026-11-28 11:51 |
 | 20261204_20471d23 | 2026-12-05 12:00 |
 | 20261211_f6a6d8f6 | 2026-12-11 19:40 |
+| 20261218_22cda7fd | 2026-12-19 09:17 |
